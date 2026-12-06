@@ -58,6 +58,9 @@ IT basics, security basics, Linux, and a little code. Don't skip this.
 | [NIST: Free and Low Cost Online Cybersecurity Learning Content](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | The US government's own maintained list of free and cheap training |
 | [The Cyber Mentor on YouTube](https://www.youtube.com/@TCMSecurityAcademy) | Hours of TCM Security course content, including large parts of their paid ethical hacking and SOC courses |
 | [John Hammond on YouTube](https://www.youtube.com/@_JohnHammond) | Free walkthroughs on malware, CTFs, programming, and beginner topics |
+| [MIT OpenCourseWare 6.858: Computer Systems Security](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/) | MIT's full systems security lectures, readings, and lab assignments, free online |
+| [SANS Free Cybersecurity Resources](https://www.sans.org/security-resources) | Free SANS webcasts, whitepapers, cheat sheets, and introductory security guides |
+| [CISA Cyber Essentials](https://www.cisa.gov/resources-tools/resources/cyber-essentials) | US government starter guide for building foundational cybersecurity habits across people, systems, and data |
 
 ### Linux, Windows and code
 
@@ -70,6 +73,8 @@ IT basics, security basics, Linux, and a little code. Don't skip this.
 | [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) | The full book, free to read online. The friendliest way into Python |
 | [CS50's Introduction to Programming with Python (Harvard)](https://cs50.harvard.edu/python/) | Harvard's Python course, free through OpenCourseWare |
 | [SQLBolt](https://sqlbolt.com/) | 18 short SQL lessons you do in the browser |
+| [The Missing Semester of Your CS Education (MIT)](https://missing.csail.mit.edu/) | Free MIT lectures and exercises covering the shell, Vim, Git, command-line tools, and debugging |
+| [SadServers](https://sadservers.com/) | Browser-based Linux troubleshooting scenarios where you diagnose and fix broken servers (free tier covers select scenarios) |
 
 ---
 
@@ -86,6 +91,11 @@ IT basics, security basics, Linux, and a little code. Don't skip this.
 | [MDN: How the web works](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works) | Clients, servers, DNS, HTTP in one article |
 | [Wireshark](https://www.wireshark.org/) and [Learn Wireshark](https://www.wireshark.org/learn) | The free packet analyzer, plus free guides on first captures and filters |
 | [Malware Traffic Analysis exercises](https://www.malware-traffic-analysis.net/training-exercises.html) | Real attack traffic to open in Wireshark |
+| [MIT OpenCourseWare 6.829: Computer Networks](https://ocw.mit.edu/courses/6-829-computer-networks-fall-2002/) | MIT graduate lecture notes and problem sets covering routing, congestion control, and network protocols |
+| [Mess With DNS](https://messwithdns.net/) | Interactive browser sandbox from Julia Evans for experimenting with real DNS records and queries |
+| [Nmap Reference Guide](https://nmap.org/book/man.html) | Official free online manual for network discovery, port scanning, and Nmap scripting |
+| [tcpdump Documentation](https://www.tcpdump.org/manpages/tcpdump.1.html) | Official reference for capturing and filtering network packets from the command line |
+| [Cisco Networking Academy: Network Defense](https://www.netacad.com/courses/network-defense) | Free self-paced course covering network monitoring, access control, firewalls, and intrusion defense |
 
 ---
 
@@ -114,6 +124,7 @@ IT basics, security basics, Linux, and a little code. Don't skip this.
 | [AboutDFIR](https://aboutdfir.com/) | A hub of DFIR tools, training, research, and jobs |
 | [Backdoors and Breaches](https://www.blackhillsinfosec.com/tools/backdoorsandbreaches/) | An incident response card game from Black Hills. [Play it online](https://home.backdoorsandbreaches.com/) |
 | [Wiz: The Cloud Hunting Games](https://www.wiz.io/ctf) | A cloud incident response CTF. Pick it from the Wiz CTF page |
+| [LetsDefend (Free Tier)](https://letsdefend.io/) | Simulated SOC platform with free introductory courses and starter alert investigations (free account) |
 
 ### Frameworks and reference
 
@@ -129,6 +140,8 @@ IT basics, security basics, Linux, and a little code. Don't skip this.
 | [Awesome Incident Response](https://github.com/meirwah/awesome-incident-response) | A curated list of IR tools and resources |
 | [Awesome Threat Detection](https://github.com/0x4D31/awesome-threat-detection) | A curated list for detection and hunting |
 | [Awesome SOC](https://github.com/cyb3rxp/awesome-soc) | A curated list for building and running a SOC |
+| [MITRE Cyber Analytics Repository (CAR)](https://car.mitre.org/) | Vendor-agnostic library of detection analytics mapped to MITRE ATT&CK techniques |
+| [NIST SP 800-61r3: Incident Response](https://csrc.nist.gov/pubs/sp/800/61/r3/final) | Official NIST recommendations for incident response planning, detection, and recovery |
 
 ### Free tools to build a home lab
 
@@ -146,6 +159,8 @@ IT basics, security basics, Linux, and a little code. Don't skip this.
 | [Hayabusa](https://github.com/Yamato-Security/hayabusa) | Fast Windows event log hunting and timelines |
 | [Chainsaw](https://github.com/WithSecureLabs/chainsaw) | Search and hunt through Windows event logs with Sigma rules |
 | [BlueTeam-Tools](https://github.com/A-poc/BlueTeam-Tools) | A big list of defender tools with short how-to notes |
+| [Velociraptor](https://github.com/Velocidex/velociraptor) | Open-source endpoint visibility, DFIR artifact collection, and threat hunting platform |
+| [Zeek](https://zeek.org/) | Open-source network security monitor that turns packet traffic into structured investigation logs |
 
 ---
 
@@ -168,6 +183,8 @@ IT basics, security basics, Linux, and a little code. Don't skip this.
 | [Intigriti Hackademy](https://www.intigriti.com/researchers/hackademy) | Free guides on vulnerability types and how to write a good report |
 | [Resources for Beginner Bug Bounty Hunters](https://github.com/nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters) | NahamSec's curated starting list |
 | [The Art of Hacking (h4cker)](https://github.com/The-Art-of-Hacking/h4cker) | Omar Santos's huge collection of ethical hacking, AI security, and DFIR references |
+| [RingZer0 CTF](https://ringzer0ctf.com/) | Year-round online CTF with free challenges across web, binary exploitation, crypto, and forensics |
+| [pwnable.kr](https://pwnable.kr/) | Free system exploitation wargame focused on memory corruption and binary vulnerabilities |
 
 ### Cheat sheets and reference
 
@@ -183,6 +200,9 @@ IT basics, security basics, Linux, and a little code. Don't skip this.
 | [Adversary Emulation Library](https://github.com/center-for-threat-informed-defense/adversary_emulation_library) | Step-by-step emulation plans for real threat groups |
 | [Red Teaming Toolkit](https://github.com/infosecn1nja/Red-Teaming-Toolkit) | A curated list of open source red team tools |
 | [RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools) | Tools and techniques with short usage notes |
+| [WADComs](https://wadcoms.github.io/) | Interactive cheat sheet of Windows and Active Directory offensive tools and command syntax |
+| [InternalAllTheThings](https://swisskyrepo.github.io/InternalAllTheThings/) | Cheat sheet focused on Active Directory, lateral movement, and internal network pentesting |
+| [NIST SP 800-115: Information Security Testing](https://csrc.nist.gov/pubs/sp/800/115/final) | Official NIST technical methodology for planning and executing security assessments |
 
 ---
 
@@ -210,6 +230,11 @@ IT basics, security basics, Linux, and a little code. Don't skip this.
 | [Damn Vulnerable GraphQL Application](https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application) | Practice attacking GraphQL |
 | [OWASP Mobile Application Security Testing Guide](https://github.com/OWASP/owasp-mastg) | The full guide for testing Android and iOS apps |
 | [Awesome Secure Defaults](https://github.com/tldrsec/awesome-secure-defaults) | Libraries that are secure out of the box |
+| [OWASP ZAP](https://www.zaproxy.org/) | Free, open-source web application vulnerability scanner and intercepting proxy |
+| [XSS Game (Google)](https://xss-game.appspot.com/) | Google's interactive browser game for learning how cross-site scripting works and how to prevent it |
+| [WebSec.fr](https://websec.fr/) | Free browser-based web security challenges covering PHP, SQL injection, and logic flaws |
+| [OWASP Dependency-Track](https://dependencytrack.org/) | Open-source Software Bill of Materials (SBOM) analysis platform for identifying vulnerable components and supply-chain risks |
+| [OWASP Threat Dragon](https://owasp.org/www-project-threat-dragon/) | Free, open-source threat modeling tool for diagramming systems and tracking security risks |
 
 ---
 
@@ -271,6 +296,9 @@ IT basics, security basics, Linux, and a little code. Don't skip this.
 | [Awesome LLM Security](https://github.com/corca-ai/awesome-llm-security) | A curated list of LLM security research and tools |
 | [AI/ML Free Resources for Security and Prompt Injection](https://github.com/anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection) | A phased learning path of free AI security resources |
 | [Arcanum AI Security Resource Hub](https://arcanum-sec.github.io/ai-sec-resources/) | A searchable directory of 100+ free AI security labs and tools. Many entries below come from it |
+| [NIST AI 100-2: Adversarial Machine Learning](https://csrc.nist.gov/pubs/ai/100/2/e2025/final) | NIST's taxonomy and terminology of attacks and mitigations for predictive and generative AI systems |
+| [OWASP Machine Learning Security Top 10](https://owasp.org/www-project-machine-learning-security-top-10/) | Catalog of the top security risks specific to training, serving, and protecting ML models |
+| [Guidelines for Secure AI System Development (NCSC/CISA)](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development) | Joint international guidance on securing AI across design, development, deployment, and operation |
 
 ### Play in your browser
 
@@ -382,6 +410,8 @@ Free and open source. You host them on your own machine, usually with Docker. Ch
 | [LLM Guard](https://github.com/protectai/llm-guard) | Open source input and output scanners for LLM apps |
 | [Purple Llama (Meta)](https://github.com/meta-llama/PurpleLlama) | Meta's open tools and evaluations for AI safety and security |
 | [PoisonedRAG](https://github.com/sleeepeer/PoisonedRAG) | Research code for poisoning a RAG knowledge base |
+| [Adversarial Robustness Toolbox (ART)](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | Open-source Python library for evaluating and defending ML models against evasion, poisoning, and extraction attacks |
+| [ModelScan (Protect AI)](https://github.com/protectai/modelscan) | Open-source scanner that detects unsafe code and serialization attacks inside ML model files |
 
 ---
 
@@ -421,6 +451,8 @@ Free and open source. You host them on your own machine, usually with Docker. Ch
 | [Awesome Embedded and IoT Security](https://github.com/fkie-cad/awesome-embedded-and-iot-security) | A curated list of tools, books, and research |
 | [Awesome Hardware and IoT Hacking](https://github.com/CyberSecurityUP/Awesome-Hardware-and-IoT-Hacking) | Another large list to explore |
 | [Awesome Connected Things Security](https://github.com/V33RU/awesome-connected-things-sec) | Resources on IoT, automotive, and wireless security |
+| [NISTIR 8259: IoT Device Cybersecurity Guidance](https://csrc.nist.gov/pubs/ir/8259/final) | NIST baseline guidance on foundational cybersecurity activities for IoT device builders and testers |
+| [HackRF Documentation](https://hackrf.readthedocs.io/) | Free official documentation and guides for software-defined radio (SDR) and RF hardware experimentation |
 
 ### Vulnerable targets and tools
 
@@ -436,6 +468,9 @@ Free and open source. You host them on your own machine, usually with Docker. Ch
 | [FirmAE](https://github.com/pr0v3rbs/FirmAE) | Emulates firmware so you can test it without the device |
 | [Firmadyne](https://github.com/firmadyne/firmadyne) | The original firmware emulation platform |
 | [Firmware Analysis Toolkit](https://github.com/attify/firmware-analysis-toolkit) | Attify's toolkit for emulating firmware |
+| [ICSim (Instrument Cluster Simulator)](https://github.com/zombieCraig/ICSim) | Open-source CAN bus simulator for practicing automotive and embedded hacking without physical hardware |
+| [PulseView (sigrok)](https://sigrok.org/wiki/PulseView) | Free, open-source logic analyzer GUI for capturing and decoding UART, SPI, and I2C signals |
+| [OpenOCD](https://openocd.org/) | Free, open-source tool for JTAG and SWD on-chip debugging, boundary scan, and flash extraction |
 
 ---
 
@@ -463,6 +498,11 @@ Free and open source. You host them on your own machine, usually with Docker. Ch
 | [ScoutSuite](https://github.com/nccgroup/ScoutSuite) | Multi-cloud security auditing |
 | [Trivy](https://github.com/aquasecurity/trivy) | Scans containers, code, and cloud configs |
 | [CSA Cloud Controls Matrix](https://cloudsecurityalliance.org/research/cloud-controls-matrix) | The cloud control framework. Free to download for internal use |
+| [AWS Well-Architected Framework: Security Pillar](https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html) | Official AWS best-practice guide covering IAM, threat detection, infrastructure protection, data security, and incident response |
+| [Google Cloud Security Foundations](https://cloud.google.com/architecture/security-foundations) | Free reference architecture and deployment blueprint for securing Google Cloud environments |
+| [CNCF Cloud Native Security Whitepaper](https://www.cncf.io/reports/cloud-native-security-whitepaper/) | Cloud Native Computing Foundation's open guide to securing containers, Kubernetes, and cloud-native workloads |
+| [Kubescape](https://github.com/kubescape/kubescape) | Open-source Kubernetes security platform for misconfiguration scanning, RBAC visualization, and compliance checks |
+| [Stratus Red Team (Datadog)](https://stratus-red-team.cloud/) | Open-source tool for safely emulating real cloud attack techniques across AWS, Azure, GCP, and Kubernetes |
 
 Run cloud labs in a fresh account you made for practice, and delete what you deploy when you are done. Vulnerable infrastructure left running can cost money.
 
@@ -490,6 +530,11 @@ Run cloud labs in a fresh account you made for practice, and delete what you dep
 | [Exploit Education](https://exploit.education/) | Virtual machines for learning exploit development |
 | [ROP Emporium](https://ropemporium.com/) | Challenges that teach return-oriented programming |
 | [Nightmare](https://github.com/guyinatuxedo/nightmare) | An intro to binary exploitation built around CTF challenges |
+| [x64dbg](https://x64dbg.com/) | Free, open-source Windows user-mode debugger widely used for malware analysis and reverse engineering |
+| [Cutter](https://cutter.re/) | Free, open-source reverse engineering platform powered by Rizin with decompilation and graph views |
+| [angr](https://angr.io/) | Open-source Python framework for symbolic execution and automated binary analysis |
+| [CAPA (Mandiant)](https://github.com/mandiant/capa) | FLARE team's open-source tool that automatically identifies attacker capabilities in executables |
+| [pwnable.tw](https://pwnable.tw/) | Free wargame platform with binary exploitation challenges ranging from beginner to advanced |
 
 ---
 
@@ -511,6 +556,11 @@ Run cloud labs in a fresh account you made for practice, and delete what you dep
 | [Sofia Santos: OSINT exercises](https://gralhix.com/list-of-osint-exercises/) | 32 free exercises with difficulty ratings |
 | [Trace Labs](https://www.tracelabs.org/) | OSINT for good. Crowdsourced searches that help find missing persons |
 | [Awesome OSINT](https://github.com/jivoi/awesome-osint) | A curated list of OSINT tools and resources |
+| [MISP (Malware Information Sharing Platform)](https://www.misp-project.org/) | Free, open-source threat intelligence platform for sharing and correlating indicators of compromise |
+| [OpenCTI](https://github.com/OpenCTI-Platform/opencti) | Open-source cyber threat intelligence platform for structuring, graphing, and analyzing threat knowledge |
+| [VirusTotal](https://www.virustotal.com/) | Free browser tool to inspect suspicious files, URLs, domains, and IP reputation (free account for API and community features) |
+| [urlscan.io](https://urlscan.io/) | Free browser sandbox for scanning and analyzing suspicious URLs, domains, TLS certificates, and web infrastructure |
+| [Bellingcat How-To Guides](https://www.bellingcat.com/resources/how-tos/) | Step-by-step open-source investigation tutorials covering geolocation, satellite imagery, and public records |
 
 ---
 
@@ -527,6 +577,11 @@ Run cloud labs in a fresh account you made for practice, and delete what you dep
 | [OWASP SAMM](https://github.com/OWASP/samm) | A maturity model for software security |
 | [Microsoft: Security, Compliance, and Identity Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/) | Free self-paced course covering compliance and identity concepts |
 | [Simply Cyber](https://simplycyber.io/) | Gerald Auger's free YouTube content, community, and Daily Cyber Threat Brief. Strong on GRC careers |
+| [NIST NICE Workforce Framework](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center) | Official NIST taxonomy defining cybersecurity work roles, tasks, knowledge, and skills (SP 800-181) |
+| [NIST SP 800-53 Rev. 5: Security and Privacy Controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) | Standard US catalog of security and privacy controls for information systems and organizations |
+| [NIST Privacy Framework](https://www.nist.gov/privacy-framework) | Free NIST framework for identifying and managing privacy risk alongside cybersecurity programs |
+| [CISA Cybersecurity Performance Goals (CPG 2.0)](https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0) | Prioritized baseline of cybersecurity practices published by CISA to reduce common organizational risks |
+| [OWASP Risk Rating Methodology](https://owasp.org/www-community/OWASP_Risk_Rating_Methodology) | Structured free methodology for estimating likelihood, impact, and severity of security risks |
 
 ---
 
@@ -549,6 +604,11 @@ Run cloud labs in a fresh account you made for practice, and delete what you dep
 | [Awesome CTF](https://github.com/apsdehal/awesome-ctf) | A curated list of CTF tools and resources |
 | [ctf-katana](https://github.com/JohnHammond/ctf-katana) | John Hammond's cheat sheet of CTF tricks |
 | [Trail of Bits CTF Field Guide](https://github.com/trailofbits/ctf) | How to get good at CTFs |
+| [Google CTF](https://capturetheflag.withgoogle.com/) | Google's annual CTF with past challenge archives and a Beginner's Quest track |
+| [NYU CSAW CTF Benchmark Archive](https://github.com/NYU-LLM-CTF/NYU_CTF_Bench) | Open archive of over 200 dockerized challenges from past NYU CSAW CTF qualifiers and finals |
+| [247CTF](https://247ctf.com/) | Continuous free CTF environment covering web, binary exploitation, cryptography, and networking |
+| [pwnable.xyz](https://pwnable.xyz/) | Free beginner-friendly binary exploitation wargame with downloadable challenge binaries |
+| [EchoCTF](https://echoctf.red/) | Free online CTF platform where you attack live target machines across multiple categories (free account) |
 
 ---
 
@@ -567,6 +627,10 @@ Certs open doors. Skills keep you in the room. These give you something to show 
 | [Cisco Networking Academy](https://www.netacad.com/) | Free self-paced courses in networking and cybersecurity |
 | [Splunk: free courses](https://www.splunk.com/en_us/training/free-courses/overview.html) | Free self-paced Splunk training |
 | [Semgrep Academy](https://academy.semgrep.dev/) | Free application security courses |
+| [Microsoft Learn Applied Skills](https://learn.microsoft.com/en-us/credentials/browse/?credential_types=applied%20skills) | Free scenario-based interactive lab assessments that award verifiable Microsoft credentials |
+| [AWS Educate](https://aws.amazon.com/education/awseducate/) | Free introductory cloud and security courses with Credly digital badges, no credit card required |
+| [Cisco Junior Cybersecurity Analyst Career Path](https://www.netacad.com/career-paths/cybersecurity) | Free multi-course career pathway on Cisco Networking Academy with a Credly digital badge upon completion |
+| [Qualys Free Training and Certification](https://www.qualys.com/training/) | Free self-paced courses, hands-on labs, and certification exams in vulnerability management and cloud security |
 
 Heads up. Older lists still say the ISC2 Certified in Cybersecurity exam is free. That program closed to new sign-ups in 2026.
 
@@ -583,6 +647,11 @@ Heads up. Older lists still say the ISC2 Certified in Cybersecurity exam is free
 | [tl;dr sec](https://tldrsec.com/) | A free weekly newsletter that rounds up the best security work |
 | [Krebs on Security](https://krebsonsecurity.com/) | Investigative reporting on cybercrime |
 | [Simply Cyber](https://simplycyber.io/) | The Daily Cyber Threat Brief, live every weekday morning |
+| [CISA Cybersecurity Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories) | Official US government alerts on active exploitation, ICS advisories, and critical patches |
+| [The Record](https://therecord.media/) | Independent cybersecurity journalism covering threat actors, breaches, ransomware, and policy |
+| [The Hacker News](https://thehackernews.com/) | Daily reporting on new vulnerabilities, malware campaigns, and security research |
+| [Schneier on Security](https://www.schneier.com/) | Bruce Schneier's long-running blog and Crypto-Gram newsletter on security, cryptography, and policy |
+| [Google Project Zero Blog](https://projectzero.google/) | Deep-dive vulnerability research and zero-day technical write-ups from Google's security team |
 
 ---
 
@@ -595,6 +664,11 @@ Heads up. Older lists still say the ISC2 Certified in Cybersecurity exam is free
 | [CyberSeek Career Pathway](https://www.cyberseek.org/pathway.html) | How roles connect, with skills and credentials for each |
 | [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/) | Paul Jerimy's chart of security certifications by area and level |
 | [roadmap.sh: Cyber Security](https://roadmap.sh/cyber-security) | A visual map of what to learn |
+| [CISA NICCS Cyber Career Pathways Tool](https://niccs.cisa.gov/tools/cyber-career-pathways-tool) | Interactive US government tool mapping cybersecurity work roles, skills, and transition paths |
+| [CyBOK (Cyber Security Body of Knowledge)](https://www.cybok.org/) | Free comprehensive guide to the foundational knowledge areas across cybersecurity disciplines |
+| [OWASP Local Chapters](https://owasp.org/chapters/) | Free local meetups, talks, and community networking with AppSec practitioners worldwide |
+| [Security BSides](https://bsides.org/) | Global directory of community-driven security conferences, mostly free or low-cost, with recorded talks |
+| [WiCyS Resources](https://www.wicys.org/resources/) | Free career webinars, guides, and community resources from Women in CyberSecurity |
 
 ---
 
@@ -607,3 +681,7 @@ Heads up. Older lists still say the ISC2 Certified in Cybersecurity exam is free
 **Instagram**: [@evabennofficial](https://www.instagram.com/evabennofficial)
 
 **TikTok**: [@evabennofficial](https://www.tiktok.com/@evabennofficial)
+
+---
+
+**Expanded & Maintained by**: [Osxninja](https://github.com/Osxninja)

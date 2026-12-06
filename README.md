@@ -51,3 +51,10 @@ And remember—cybersecurity is for everyone. You belong here.
 
 **TikTok**: [@evabennofficial](https://www.tiktok.com/@evabennofficial)
 
+---
+
+## Portfolio & Community Contributions
+
+Expanded and maintained as a public community resource and portfolio showcase by **Osxninja**:
+
+- **GitHub**: [Osxninja](https://github.com/Osxninja)
